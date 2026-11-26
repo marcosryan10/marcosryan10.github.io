@@ -11,3 +11,6 @@
 
 
 .portrait .portrait-sign{left:0;right:0;bottom:26px;text-align:center;padding-inline:16px}.header-contact{display:flex;flex-direction:column;align-items:center;line-height:1.45}.header-contact small{font-size:12px;color:var(--muted);margin-top:3px}.availability{align-items:flex-start;max-width:460px}.availability>span{flex-shrink:0;margin-top:8px}.project-detail{display:block;margin-top:12px}.project-body{flex-wrap:wrap}.project-body>div{min-width:0}.contact .actions{flex-wrap:wrap}@media(max-width:760px){.header-contact{display:none}.portrait .portrait-sign{bottom:24px}.availability{text-align:left;max-width:340px;margin-inline:auto}.project-detail{margin-top:14px}.contact .actions .text-link{margin:0}.contact .actions{justify-content:center}}
+
+.project-image,.featured .project-image{display:flex;align-items:center;justify-content:center;aspect-ratio:1.6;padding:38px 16px 16px}.project-image img{width:100%;height:100%;object-fit:contain;object-position:center;border-radius:4px;box-shadow:none}.project-image:hover img{transform:none}@media(max-width:760px){.project-image,.featured .project-image{aspect-ratio:1.5;padding:34px 12px 12px}}
+
