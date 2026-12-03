@@ -1,27 +1,19 @@
 # Meu portfólio
 
-Sou Marcos Ryan, estudante de Análise e Desenvolvimento de Sistemas no IFNMG, campus Almenara. Criei este site para apresentar meus projetos, o que estou aprendendo e meus contatos.
+Sou Marcos Ryan, estudante de ADS no IFNMG, campus Almenara. Este é meu portfólio com meus projetos, minha formação e meus contatos.
 
 **Site:** https://marcosryan10.github.io/
 
-## O que usei
+Usei React, TypeScript e Tailwind CSS. As animações são feitas com Framer Motion, os ícones são do Lucide React e a fonte é Kanit.
 
-- HTML para organizar o conteúdo.
-- CSS para o visual e a adaptação ao celular.
-- JavaScript para o menu no celular.
-- GitHub Pages para hospedar o site.
+## Rodar no computador
 
-O projeto não usa framework nem banco de dados. As fontes são Manrope e DM Sans, do Google Fonts.
+O código fica na pasta `source`.
 
-## Projetos apresentados
+```bash
+cd source
+npm install
+npm run dev
+```
 
-- **Barba & Hora:** agendamento para barbearia.
-- **Atlética Maccoloco:** site com notícias, inscrições, loja e área da direção.
-
-As tecnologias desses projetos estão descritas nos próprios cards.
-
-## Como abrir
-
-Baixe o repositório e abra o arquivo `index.html` no navegador. Não precisa instalar nada.
-
-Para atualizar o site, altero os arquivos e envio as mudanças para a branch `main`.
+Para publicar uma atualização, executo `npm run build`, copio o conteúdo de `source/dist` para a raiz do repositório e envio as mudanças para a branch `main`. O GitHub Pages publica o site.
